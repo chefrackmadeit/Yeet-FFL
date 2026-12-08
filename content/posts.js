@@ -36,6 +36,51 @@
 // 📝 WEEKLY REVIEW — recap of the week that just finished. Newest first.
 export const weeklyReview = [
   {
+    id: "wr-2026-week12-key-baby-round-2",
+    date: "Dec 3, 2026",
+    title: "Key Baby Round 2 Review What It Do",
+    body: `All the fixings for Thanksgiving week of Fantasy Football  *HEY SIRI PLAY - THE ROCK ENTRANCE THEME SONG ON WWE* Before reading these rankings 
+
+WELL LETS JUST SAY THE WINNERS OF THIS WEEK FUCKING WON!!!!!!!!!!!!!!!!!!!
+LIKE ABSOLUTELY FUCKING WHOOOOOOOOOOOOOOOOOOOPPPPPPPEEEEDDDDD ASSSS with an AVG margin of victory of 65.5 Points - It’s Ironic because its was Thanksgiving Week and lets just say the Losers got stuffed like a Thanksgiving Day Turkey…   Needless to Say Let’s Run it and were talking like the Turkey Bowl in 2018 with Bloody Noses and Cleats being broken type shit … Not like this Years where it was a Cook Off - Cause were old ….  *RUN THE HIGHLIGHTS* - CHRIS BERMAN VOICE FROM 1995 
+
+1st. Nicotine Leech -  What can I say you bent me over and gave me the business. Team is looking extremely HEALTHY for a BIG TIME push to for a healthy healthy playoff run you beat whipped and waddle by 69 number you know as I write these rankings, I don’t know what’s better having a little 69 in my life eating double cheeseburgers.
+
+2nd. Big V - 
+Tozzi, I feel like we do this song and dance every year. You got a great fucking team throughout the regular season and then something fucking happens in the playoffs. I mean the two heavyweights are you and Kerner and it’s ironic because have either of you ever made it to the championship game or wanna ring for that matter? I have no room to talk because I’ll be eating double cheeseburgers at McDonald’s but I might add. I’m going to enjoy it.
+
+3rd. I am angler.
+A.k.a. Jackson Smith Njigbas adopted father. A.k.a. the steam room plus plunge host. And most of all the greatest VC deer of all time. We got JC money 1020. What can I say you’re eating for when you win you fucking win and when you lose you fucking lose. Honestly, a tossup between your team Big V nicotine for who’s gonna push for this glorious championship. Keep up the good work. Keep asking ChatGPT who to start and who to start who to sit? And we’ll go from there.
+
+4th. Richmond barebacks
+A.k.a. the commissioner a.k.a. Mr. Se see the good and everyone. Mr. I’ll also dog your ass. Mr. whenever I can hit somebody with a good one I can do it. You’re seven and five you’re in the mix there is not really much to say I’ll see you in December
+
+5th my mother‘s pepperonis
+KT this is more of a come to Jesus moment rather than a ranking I just wanna say I really appreciate that. You finally came clean about putting gum in my hair at Brill‘s fourth grade birthday party it finally gave me closure on some childhood trauma that I was really dealing with and I’m finally able to overcome you’re in the mix I feel like your team can do some damage in the playoffs, but you gotta get there first I’ll see you on the other side boss man I hope you’re still fucking lace in it. On the links out there brother.
+
+6th the space, Browns, a.k.a. the newest father of the group a.k.a. the wild lefty a.k.a. the Ley Bambino, a.k.a. Nate Shaq daddy himself Shakti you’re six and six you’re in the mix. I also beat you a couple weeks back, but I think it was because of the lack of sleep and the lack of focus you have. I’m Fantasy Football right now with being a new father I’m not gonna hold it against you, but I’m also grateful for you letting me beat you in that week. Your team‘s good you’re in the mix if Rashad Stevenson puts up 4 TD’s a week you’re probably gonna be in the championship. Keep it up brother great GM over there.
+
+7th 50 uhhh Bentley Uhhh 
+
+Magoo Mr. five and seven in the pack of the five and seven Patagonians you’re five and seven you’re in the mix you’re in seventh place you got a team I think you also colluded with Spencer on that trade you did but that’s neither here or there will let it slide. Good luck in the rest of the season.
+
+8th we have Mr. SLash himself Preston Brickner
+
+You’re five and seven you’re in the middle of the pack between you, Magoo, ZG, Michael, Lash, who the fuck knows who’s gonna make the playoffs but I wish you the best of luck
+
+9th we have Mike Lash a.k.a. Mr. Cook Mr. let me figure out food Mr. I’m down to eat whatever Mr. you have plenty Mr. I got this shit you’re in the five and seven pack two and it’s five and seven you know who’s gonna make the playoffs he got some odds he got some down so we’re gonna figure it out. I’m hoping for the best.
+
+10th we have Z Jeezy, Mr. McF 
+
+YOU’RE FIVE AND SEVEN I DON’T KNOW WHAT YOU WANT ME TO TELL YOU. IT’S THE SAME FUCKING THING FOR ALL THE FIVE AND SEVEN PEOPLE ABOVE. YOU FIGURE THE FUCK OUT. BUT YOU AND THE REST OF THE FIVE AND SEVEN MC FUCKING FUCK FUCK FUCKS HAVE A DEADLY DUEL BETWEEN YOU GUYS, SO WE’LL FIGURE IT OUT
+
+11 PLACE WE HAVE MR. CRAN EATERS A.K.A. MR. COLLUSION A.K.A. MR. I’M GONNA MAKE TRADES JUST LIKE THE WAY I CLOSE DEALS AT MARSHALL FLOORING. I DON’T KNOW HOW THE FUCK YOU DO IT BUT DOESN’T MATTER CAUSE YOU CLOSE THE FUCKING DEALS YOU’RE FOREIGN EIGHT I DON’T KNOW HOW IN GOD’S SCREEN YOU’RE GONNA MAKE THE PLAYOFFS BUT YOU KNOW THERE’S A BUNCH OF FIVE AND SEVEN TEAMS ABOVE YOU. I WISH YOU NOTHING BUT THE BEST BUT WE’LL SEE.
+
+AND LAST, BUT NOT LEAST, WE HAVE ME WHIPPED AND WADDLED A.K.A. MR. ACTION BRONSON A.K.A. YOUR FAVORITE BURGER KING‘S BURGER, KING HIMSELF THE GOD, ALMIGHTY DOUBLE CHEESE, NO PICKLE ADD BIG MAC SAUCE HIMSELF CONNOR KIWI, CONNOR KEELEY YOU’RE TWO AND 10 YOU’RE LOOKING FORWARD TO BURGERS. I DON’T KNOW HOW YOU’RE DOING IT BUT YOU KNOW THAT PYTHONS BE BYGONES. I’M EXTREMELY EXCITED FOR THE OPPORTUNITY TO REPRESENT YEETGANG FANTASY FOOTBALL LEAGUE AT MY NEIGHBORHOOD MCDONALD’S. I THINK I’M GONNA MAKE RECORD-BREAKING TIME. I THINK I’M GONNA DEMOLISH THE BURGERS. I’M VERY EXCITED FOR WHAT’S IN STORE FOR ME THERE AND I REALLY HAVE NOTHING ELSE TO SAY THANK YOU ALL FOR THIS FANTASY FOOTBALL REVIEW. I KNOW IT’S KIND OF ASS. I KNOW IT’S KIND OF SUMMED UP, BUT I HAD A DUTY TO GET THESE OUT TO YOU BEFORE KICKOFF FOR WEEK 13.
+
+THAT BEING SAD I HOPE EVERYONE HAD A WONDERFUL THANKSGIVING. I HOPE THIS WEEK YOU GET THE STUFF FOR THANKSGIVING DAY TURKEYS AND EAT YOUR LEFTOVER. IT’S JUST LIKE HOW YOU’RE GONNA EAT YOUR OPPONENTS THIS WEEK. DON’T FORGET TO THROW ON A LITTLE GRAVY TO MAKE IT A LITTLE SOGGY. DON’T FORGET TO GET SOME SECONDS AND EXTRAS SO YOU CAN TASTE THE GLORIOUS NEST OF A BEAUTIFUL THANKSGIVING DAY MEAL. I HOPE YOU ALL GET TO ENJOY THE FRUITS OF YOUR LABOR AND I HOPE AS WE SNUGGLE ON INTO THE END OF THE YEAR, IT IS SMOOTH SAILING FOR THE PEOPLE THAT ARE GOING TO MAKE THE PLAYOFF SOME FOR THE PEOPLE THAT ARE FIVE AND SEVEN I HOPE THIS GAME OF INCHES LANDS IN YOUR FAVOR. BUT I LEAVE YOU WITH THIS ISSUE, SANDERS, OUR FUTURE?`,
+  },
+  {
     id: "wr-2026-week11-power-rankings",
     date: "Nov 24, 2026",
     title: "Week 11 YEET FFL Power Rankings",
