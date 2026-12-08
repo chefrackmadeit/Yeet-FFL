@@ -24,6 +24,7 @@ import {
   previewArchive,
   currentPreviewDate,
   previewSignoff,
+  previewIntro,
 } from "@/content/homepage";
 import ReactionBar from "./ReactionBar";
 
@@ -51,6 +52,10 @@ function ArchivePosts() {
             </span>
           </summary>
           <div className="post-content">
+            {wk.intro &&
+              paras(wk.intro).map((p, i) => (
+                <p key={`i${i}`} style={{ margin: "0 0 10px" }}>{p}</p>
+              ))}
             {(wk.matchups || []).map((m, i) => (
               <div className="preview-card" key={i}>
                 <div className="preview-desc">{m}</div>
@@ -157,6 +162,10 @@ export default async function WeeklyPreview() {
           <p className="sub" style={{ marginTop: 0 }}>
             Week {week} · projected from set lineups · odds are just for fun.
           </p>
+          {previewIntro &&
+            paras(previewIntro).map((p, i) => (
+              <p key={`intro${i}`} style={{ margin: "0 0 10px" }}>{p}</p>
+            ))}
           {games.map((g) => (
             <div className="preview-card" key={g.mid}>
               <div className="preview-desc">

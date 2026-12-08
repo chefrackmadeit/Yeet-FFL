@@ -23,12 +23,49 @@ export const yeetNewsNetwork = `Nothing new except this site which is sick as he
 // current. When a new week starts, move the finished week's blurbs down into
 // previewArchive below so they live on as a collapsible historical post.
 // Date shown on the current week's preview dropdown (instead of "updates live").
-export const currentPreviewDate = "Nov 24, 2026";
+export const currentPreviewDate = "Dec 8, 2026";
 
 // Sign-off shown at the bottom of the current week's preview.
 export const previewSignoff = `Claude out. ✊🏽✊🏽✊🏽`;
 
+// Optional intro paragraphs shown at the top of the CURRENT week's preview
+// (e.g. the playoff picture). Separate paragraphs with a blank line.
+export const previewIntro = `Final week of the regular season, and the bracket is basically cooked. Big V….ictory and Nicotine Leech (both 9-4) are in and fighting for the two first-round byes, with 👀☄️🏌️, Carol’s Peps and the Richmond Barebacks (all 8-5) also punched in. Sleeper breaks ties on points, so Jesse's league-best 1,887.24 PF means a Jesse win plus a Tozzi or Kerner stumble steals a bye. The Space Browns are 7-6 with 1,843.38 PF, which is about 290 points of bubble wrap nobody is climbing over in one week.
+
+Preston, Mike and Magoo, you're 6-7 and technically still breathing. All you need is a win, a Nate loss, and to outscore him by roughly 290 (Preston), 304 (Mike) or 337 (Magoo) points. Stranger things have happened. Not in this league, but somewhere.
+
+Mcfuck (5-8) and Crayon Eaters Inc. (4-9) are officially eliminated and playing for pride, which neither has shown since August. Spencer also leads the league with 1,884.8 points against, so even the schedule wanted him dead.
+
+And Keeley: 2-11, max 3-11, can't catch Spencer at 4-9. Last place is all but locked, so stretch that jaw and start carb-loading, because the burger gauntlet is coming for you.`;
+
 export const matchupBlurbs = {
+  "14:1": `Team D’Brickashaw (proj 132.1) is a modest favorite over Crayon Eaters Inc. (proj 121.2), which is a fancy way of saying two guys who'll be watching the playoffs from the couch get to slap each other one last time. Preston rode Zach Charbonnet (26.5) and Matthew Golden (25.6) to a win last week, but Tucker Kraft's 3.7 was a tight end who clearly forgot the snap count. Spencer got 29.2 from Ja'Marr Chase and 23.8 from Saquon, but Sam Roush's goose egg and a league-worst 1,884.8 points against mean even the schedule makers want him dead. Preston is technically alive if Nate loses and he outscores him by about 290 points, so light a candle, bro, and Spencer, enjoy the meaningless dub if you get it.`,
+
+  "14:2": `Nicotine Leech (proj 127.8) is a 33-point favorite over The Space Browns (proj 94.4), and Nate's lineup projects like it got left out in the rain. Kerner is 9-4 and in with Khalil Shakir (20) and Jonah Coleman (16.3) carrying, but a 99.84 turd against Magoo with Sam LaPorta posting a 5.3 nearly pissed his bye away. Nate is all but in thanks to a 1,843.38 PF cushion and 30-point games from Pat Bryant (31.5) and Carnell Tate (30.7), but CeeDee and Javonte are projected for a combined zero and Dalton Schultz's 1.5 was a tight end doing the mannequin challenge. A 94 projection into a bye-hunting Kerner means Nate backs into the playoffs bent over the hood of his own car.`,
+
+  "14:3": `Mid Mike & The Boyz (proj 113.3) is a slight favorite over Mcfuck (proj 103.7), so this is a two-man funeral where only one corpse is still twitching. Mike stunned Jesse 114.4 to 76.92 behind Drake London (22.8), Ladd McConkey (17.2) and the Bears D (15), though Kyren Williams' 2.5 was an RB running like he was carrying groceries. ZG got 29.9 from Rome Odunze and 20.8 from Bucky Irving, but David Montgomery's 7.9 and a 5-8 record mean his season ended weeks ago and nobody had the heart to tell him. Mike needs a win, a Nate loss and a measly 304-point swing to sneak in, so the commish is officially in miracle mode while ZG finally gets to play spoiler.`,
+
+  "14:4": `Carol’s Peps (proj 108.4) is a coin-flip favorite over They Hated Jesus Too (proj 101.3), with KT already punched in and Magoo begging for a resurrection. KT is 8-5 and clinched with CMC (24.8) and Kenneth Walker (19) doing the heavy lifting, but Chris Olave's 1.9 was a receiver running routes in a Walmart parking lot. Magoo got a monster 40.9 from Justin Jefferson to upset Kerner, though Sam Darnold (6.28) and George Pickens (5.3) played like they shared a handle of Fireball the night before. A 7-point gap is anybody's game, and Magoo's path is simple: win, have Nate lose, and outscore him by about 337, so Jesus may need to pull off one more comeback.`,
+
+  "14:5": `👀☄️🏌️ (proj 144.8) is a 35-point favorite over the Richmond Barebacks 🍑💦 (proj 110.3), and Civil's lineup is about to get rearranged like a drunk's living room. Jesse is 8-5, clinched and sitting on a league-best 1,887.24 PF with Blake Corum (13) and T.J. Hockenson (10.8) showing up, though laying a 76.92 turd against the commissioner was a crime against football. Civil is in after upsetting Tozzi 140.22 behind Brock Purdy (29.32) and Tetairoa McMillan (22.4), but Makai Lemon's 5.1, the lowest PF of any playoff team and the league's softest schedule (1,494.56 PA) say he snuck in through the doggy door. If Jesse wins and Tozzi or Kerner trips, the points tiebreak hands him a bye, so Civil, go ahead and assume the position because you're the speed bump.`,
+
+  "14:6": `Big V….ictory (proj 123.1) is a 32-point favorite over Whipped & Waddled (proj 90.7), and Keeley's last regular-season game is basically a pre-burger warmup. Tozzi is the 9-4 top seed with Jahmyr Gibbs (23.5), Tyler Allgeier (21.8) and Christian Watson (20.3) cooking, though Nico Collins (4.5) and Malik Nabers (4.7) combined for less than a kicker while Civil knocked him off. Keeley got 20.2 from Bryce Young and 17.4 from KC Concepcion, but Alvin Kamara's 1.5 and Brian Thomas Jr.'s zero are why he's 2-11 with the league's worst 1,431.18 PF. Tozzi wins this and the bye is his, while Keeley should save his strength because those McDoubles aren't going to eat themselves.`,
+
+};
+
+// Week 13 — no preview was posted that week; backfilled with basic odds.
+// Projections rebuilt from each team's final starting lineup.
+const week13Lines = [
+  `The Space Browns (proj 122.2, -125) vs Crayon Eaters Inc. (proj 118.2, +125). Final: The Space Browns 150.48, Crayon Eaters Inc. 108.30.`,
+  `Team D’Brickashaw (proj 138.6, -135) vs Mcfuck (proj 133.3, +135). Final: Team D’Brickashaw 134.26, Mcfuck 123.80.`,
+  `Nicotine Leech (proj 129.0, -125) vs They Hated Jesus Too (proj 124.5, +125). Final: They Hated Jesus Too 125.88, Nicotine Leech 99.84 (upset).`,
+  `👀☄️🏌️ (proj 137.6, -265) vs Mid Mike & The Boyz (proj 119.7, +265). Final: Mid Mike & The Boyz 114.40, 👀☄️🏌️ 76.92 (upset).`,
+  `Carol’s Peps (proj 126.7, -925) vs Whipped & Waddled (proj 87.8, +925). Final: Carol’s Peps 114.42, Whipped & Waddled 81.30.`,
+  `Big V….ictory (proj 142.3, -255) vs Richmond Barebacks 🍑💦 (proj 125.1, +255). Final: Richmond Barebacks 🍑💦 140.22, Big V….ictory 134.22 (upset).`,
+];
+
+// Week 12 blurbs — archived (moved into previewArchive below on Dec 8, 2026).
+const week12Blurbs = {
   "12:1": `Mcfuck (proj 133) barely edges Crayon Eaters Inc. (proj 130.5), and it's a 4-7 vs 4-7 slap fight between two teams who've both been getting railed by the schedule all year. Spencer got 25 from Mahomes and 13 from Cam Little's kicking leg, but Ja'Marr Chase's 8.1 and a 5.1 from Dawson Knox, his free-agent tight end, were a double dose of nothing. ZG got 26 from Chuba Hubbard and 19 from Bucky Irving, though Brenton Strange's 4.6 was a tight end doing a Weekend at Bernie's impression. A 2.5-point gap is a coin flip, so whoever's scrubs finally stop jerking off in the end zone gets to climb out of the basement.`,
 
   "12:2": `The Space Browns (proj 125) are a solid favorite over They Hated Jesus Too (proj 110), and Magoo's last-week fluke is about to get a reality check. Nate got 30.2 from CeeDee and 24.1 from Javonte Williams, the guy he swindled out of Mike, but J.K. Dobbins laid a flat zero like he was dragging a refrigerator through mud. Magoo hung 147.4 behind George Pickens (23.8) and Antonio Williams (21.2), but Mark Andrews (3.4) played tight end like a lawn ornament and 5-6 says last week was a hot streak and not a personality. A 15-point gap says Nate wins and Magoo goes back to being the guy who gets a crown welded to his skull.`,
@@ -188,6 +225,20 @@ const week3Blurbs = {
 // week wraps, paste its matchupBlurbs values here as a new entry at the top.
 // ---------------------------------------------------------------------------
 export const previewArchive = [
+  {
+    week: 13,
+    title: "Week 13 Preview",
+    date: "Dec 1, 2026",
+    intro: `No preview went up this week, so here are the basic odds (rebuilt from final lineups) and how it shook out.`,
+    matchups: week13Lines,
+  },
+  {
+    week: 12,
+    title: "Week 12 Preview",
+    date: "Nov 24, 2026",
+    matchups: Object.values(week12Blurbs),
+    signoff: `Claude out. ✊🏽✊🏽✊🏽`,
+  },
   {
     week: 11,
     title: "Week 11 Preview",
