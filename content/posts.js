@@ -38,7 +38,7 @@ export const weeklyReview = [
   {
     id: "wr-2026-week12-key-baby-round-2",
     date: "Dec 3, 2026",
-    title: "Key Baby Round 2 Review What It Do",
+    title: "Week 12 Key Baby Round 2 Review What It Do",
     body: `All the fixings for Thanksgiving week of Fantasy Football  *HEY SIRI PLAY - THE ROCK ENTRANCE THEME SONG ON WWE* Before reading these rankings 
 
 WELL LETS JUST SAY THE WINNERS OF THIS WEEK FUCKING WON!!!!!!!!!!!!!!!!!!!
