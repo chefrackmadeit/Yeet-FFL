@@ -36,6 +36,13 @@
 // 📝 WEEKLY REVIEW — recap of the week that just finished. Newest first.
 export const weeklyReview = [
   {
+    id: "wr-2026-week13-graphs-charts-farts",
+    date: "Dec 9, 2026",
+    title: "Week 13 - Graphs, Charts, and Farts",
+    body: `For those of you who can't read good, we have charts and graphs featured in this weeks breakdown!`,
+    links: [{ label: "Read the Week 13 breakdown (PDF)", url: "/YEET-Week13-Review.pdf" }],
+  },
+  {
     id: "wr-2026-week12-key-baby-round-2",
     date: "Dec 3, 2026",
     title: "Week 12 Key Baby Round 2 Review What It Do",
